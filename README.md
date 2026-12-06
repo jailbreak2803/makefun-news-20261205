@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/news-image-20261205/jailbreak2803/makefun-news-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 [![reward](https://make.fun/badge/news-image-20261205/jailbreak2803/makefun-news-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-A one-page newspaper front page that sums up the world news of Saturday 5 December 2026 in a single image: six stories — the Sarov nuclear-centre blast, a US F-16 down near Hormuz, Papua's riot toll, bitcoin's two-year low, the browsers' encryption switch, and the Vatican abuse report — each captioned with its sources printed on the picture. The program itself simply delivers that picture as `entry.png`.
+A one-page newspaper front page that sums up the world news of Saturday 5 December 2026 in a single image: six stories — the Fujian tunnel fire, a US F-16 down near Hormuz, Papua's riot toll, bitcoin's two-year low, the browsers' encryption switch, and the Vatican abuse report — each captioned with its sources printed on the picture. The program itself simply delivers that picture as `entry.png`.
 
 ## The six stories (sources as printed on the picture)
 
-1. **Blast at nuclear centre kills 5** — A powder charge blows up at the Sarov weapons research site in Russia; officials say there is no radiation risk. *WSJ · CNN*
+1. **Tunnel fire kills 26** — A truck catches fire inside the Jikeng tunnel on the Shenyang–Haikou expressway in Fujian, trapping a bus behind it; 26 die and the truck driver is held. *Xinhua · Al Jazeera*
 2. **F-16 down near Hormuz** — A US jet crashes near the Strait of Hormuz; a drone boat rescues the pilot. *Reuters · WSJ*
 3. **Papua riots: 62 dead** — Indonesian police raise the toll: 69 injured, over 11,000 evacuated. *NHK · Al Jazeera*
 4. **Bitcoin sinks to 2-year low** — Crypto tumbles 14% as an AI encryption alert rattles markets. *Reuters · Manila Times*
